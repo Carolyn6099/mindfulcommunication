@@ -820,3 +820,6 @@ footer h5 {
 .bg-warm   { background: var(--warm-tint); }
 .bg-tint   { background: white; }
 .section-border { border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
+
+/* Joining pages: keep text white on orange buttons */
+.detail-block a.btn-orange { color: white; text-decoration: none; }
